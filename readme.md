@@ -27,6 +27,10 @@ Huge thanks to Aby ([@abynim](https://twitter.com/abynim)) for his help with thi
 
 Icon is by [Matt Skiles](https://twitter.com/matthewskiles). The lion is so good!!
 
+### Why "A Lion"?
+
+Why did the lion break up with the zebra? Because their relationship just wasn't *aligned*. 🦁
+
 ### Other plugins
 
 - [🐈 Truncat...](https://github.com/KevinGutowski/Truncat)
